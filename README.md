@@ -2,7 +2,7 @@
 
 **The law of 194 jurisdictions, formalised in Lean. In one weekend.**
 
-> sLean = slop + Lean. This repository is a parody. See [Is this real?](#is-this-real)
+> sLean = slop + Lean. This repository is a parody.
 
 ## Results
 
@@ -82,9 +82,3 @@ It compiles with no `sorry` and no custom axioms. This tells you nothing about t
 - [x] The law
 - [ ] Ethics
 - [ ] The 3 jurisdictions pending existence
-
-## Is this real?
-
-No. It is a joke about a genre of announcement: "we formalised the law of country X in Lean." Many of those projects prove that cross-references point at something that exists, which is useful linting, and then describe it as formalising the law. A proof assistant checks that a proof matches its statement. It never checks that the statement matches the statute.
-
-The numbers above are invented, apart from the timing row and the non-empty-quote check, which are modelled on things observed in real repositories. No real project or person is named here, and people do this work properly: see Catala, and the long line of rules-as-code research.
